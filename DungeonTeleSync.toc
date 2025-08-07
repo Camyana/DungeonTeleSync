@@ -1,0 +1,7 @@
+## Interface: 110200
+## Title: DungeonTeleSync
+## Notes: Detects when group members cast dungeon teleport spells
+## Author: Cam
+## Version: 1.0.0
+
+DungeonTeleSync.lua
